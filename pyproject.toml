@@ -1,0 +1,14 @@
+[project]
+name = "zach-manager"
+version = "1.0.0"
+description = "A personal business management system"
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+dependencies = [
+    "django>=4.1.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
